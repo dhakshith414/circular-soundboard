@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circular Sounds</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sound-Circle</h1>
+  <p>Click the buttons around the circle to play sounds!</p>
+
+  <div class="circle">
+    <button class="sound-btn pos-top" data-sound="bell">Bell</button>
+    <button class="sound-btn pos-right-top" data-sound="clap">Clap</button>
+    <button class="sound-btn pos-right-bottom" data-sound="pop">Pop</button>
+    <button class="sound-btn pos-left-bottom" data-sound="drum">Drum</button>
+    <button class="sound-btn pos-left" data-sound="laugh">Laugh</button>
+  </div>
+
+  <div class="controls">
+    <label>Volume</label>
+    <input type="range" id="volume">
+    <button id="muteBtn">Mute</button>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
+
